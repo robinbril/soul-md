@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Archived and consolidated into [robinbril/claude-code-harness](https://github.com/robinbril/claude-code-harness) (v2.0.0).** Active development continues there under `guidelines/SOUL.md`.
+
 # SOUL.md
 
 A character and posture file for a coding agent (Claude Code, Codex, Cursor, or any host that loads a persona). It complements your operating manual: the manual says how the agent works (config, tools, process), the SOUL says who it is.
